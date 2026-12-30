@@ -61,12 +61,6 @@ I'm building an ecosystem that spans **education, business automation and operat
 
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/PyBack-end/clonx">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PyBack-end&repo=clonx&theme=midnight-purple&hide_border=true" alt="ClonX repository card"/>
-  </a>
-</p>
-
 ### [ClonX](https://github.com/PyBack-end/clonx)
 **Website Mirroring & Developer Tooling**
 
@@ -102,12 +96,12 @@ A Go-based CLI for mirroring websites you own or have explicit permission to cop
 ## GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PyBack-end&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=12" alt="GitHub stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PyBack-end&layout=compact&theme=midnight-purple&hide_border=true&border_radius=12" alt="Top languages"/>
+  <img width="49%" src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/output/stats.svg" alt="GitHub stats"/>
+  <img width="49%" src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/output/top-langs.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=PyBack-end&theme=midnight-purple&hide_border=true&border_radius=12" alt="Streak stats"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=PyBack-end&theme=midnight-purple&hide_border=true&border_radius=12" alt="Streak stats"/>
 </p>
 
 ### Contribution Snake
