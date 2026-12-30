@@ -31,78 +31,52 @@ I'm building an ecosystem that spans **education, business automation and operat
 
 <p align="center">
   <b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=python,go,js,ts,c,rust,dart&theme=dark" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,go,js,ts,c,rust,dart&theme=dark" alt="Python, Go, JavaScript, TypeScript, C, Rust and Dart"/>
 </p>
 
 <p align="center">
-  <b>Frameworks, Frontend & Desktop</b><br><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,nextjs,tailwind,flutter,tauri&theme=dark" alt="Frameworks and frontend"/>
+  <b>Frameworks & Frontend</b><br><br>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,nextjs,tailwind,flutter&theme=dark" alt="FastAPI, Flask, Django, React, Next.js, Tailwind CSS and Flutter"/>
 </p>
 
 <p align="center">
-  <b>Data & Geospatial</b><br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite&theme=dark" alt="Databases"/>
-  <br><br>
-  PostgreSQL/PostGIS · Geospatial data pipelines · Scientific data processing
+  <b>Data & Databases</b><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite&theme=dark" alt="MySQL, PostgreSQL, Redis and SQLite"/>
 </p>
 
 <p align="center">
   <b>Infrastructure & Tooling</b><br><br>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,cloudflare,git,github,vscode&theme=dark" alt="Infrastructure"/>
-  <br><br>
-  CI/CD · MCP integrations · AI/ML inference · RAG · Distributed systems · API security · Applied cryptography
+  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,cloudflare,git,github,vscode&theme=dark" alt="Docker, Nginx, Linux, Ubuntu, Cloudflare, Git, GitHub and VS Code"/>
+</p>
+
+<p align="center">
+  <b>Other Technologies</b><br><br>
+  <img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS"/>
+  <img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge" alt="Model Context Protocol"/>
+  <img src="https://img.shields.io/badge/AI%2FML-6E40C9?style=for-the-badge" alt="AI and machine learning"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<p align="center">
+  <a href="https://github.com/PyBack-end/clonx">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PyBack-end&repo=clonx&theme=midnight-purple&hide_border=true" alt="ClonX repository card"/>
+  </a>
+</p>
 
 ### [ClonX](https://github.com/PyBack-end/clonx)
 **Website Mirroring & Developer Tooling**
 
-A Go-based CLI for mirroring websites you own or have explicit permission to copy. It supports static and rendered captures, local serving, inspection, diagnostics and optional agent integrations.
+A Go-based CLI for mirroring websites you own or have explicit permission to copy. Supports static and browser-rendered captures, local serving, inspection, diagnostics and optional agent integrations.
 
 - Cross-platform Go CLI
-- Static and browser-rendered mirroring
+- Static and rendered website mirroring
 - Local preview and inspection
-- Optional MCP/agent integration
+- Optional agent integrations
 - MIT licensed
-
-</td>
-<td width="33%" valign="top">
-
-### Turyen
-**Local-First Personal AI Assistant**
-
-A context-aware desktop assistant designed around private, evidence-grounded recall. It combines a Go orchestration backend with Python intelligence, Rust normalization and a persistent MySQL data layer.
-
-- Retrieval and evidence-backed answers
-- Local context, projects and task memory
-- Claim review and verification boundaries
-- Privacy-aware capture and policy controls
-- Tauri desktop application foundation
-
-</td>
-<td width="33%" valign="top">
-
-### [EAK Orbitals](https://eakorbitals.com)
-**Earth Intelligence & AI Systems**
-
-Professional software engineering work on a modular Earth-intelligence platform, spanning geospatial infrastructure, scientific data systems, model integration and customer-facing applications.
-
-- Earth and geospatial intelligence platform
-- Data, model and inference integration
-- Satellite and Virtual Earth workflows
-- Authenticated customer applications
-- AI-assisted analysis and orchestration
-
-</td>
-</tr>
-</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
 
