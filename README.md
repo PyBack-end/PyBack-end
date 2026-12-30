@@ -31,22 +31,26 @@ I'm building an ecosystem that spans **education, business automation and operat
 
 <p align="center">
   <b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=python,go,js,ts,c&theme=dark" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,go,js,ts,c,rust,dart&theme=dark" alt="Languages"/>
 </p>
 
 <p align="center">
-  <b>Frameworks & Frontend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,nextjs,tailwind,prisma&theme=dark" alt="Frameworks"/>
+  <b>Frameworks, Frontend & Desktop</b><br><br>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,nextjs,tailwind,flutter,tauri&theme=dark" alt="Frameworks and frontend"/>
 </p>
 
 <p align="center">
-  <b>Data</b><br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis&theme=dark" alt="Databases"/>
+  <b>Data & Geospatial</b><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite&theme=dark" alt="Databases"/>
+  <br><br>
+  PostgreSQL/PostGIS · Geospatial data pipelines · Scientific data processing
 </p>
 
 <p align="center">
   <b>Infrastructure & Tooling</b><br><br>
   <img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,cloudflare,git,github,vscode&theme=dark" alt="Infrastructure"/>
+  <br><br>
+  CI/CD · MCP integrations · AI/ML inference · RAG · Distributed systems · API security · Applied cryptography
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
@@ -57,63 +61,48 @@ I'm building an ecosystem that spans **education, business automation and operat
 <tr>
 <td width="33%" valign="top">
 
-### Pick10
-**AI Subject Selection & Career Guidance**
+### [ClonX](https://github.com/PyBack-end/clonx)
+**Website Mirroring & Developer Tooling**
 
-Helps South African learners make informed Grade 10 subject choices using academic data, career pathways and AI recommendations. The entry point into the **LearnStack** education ecosystem.
+A Go-based CLI for mirroring websites you own or have explicit permission to copy. It supports static and rendered captures, local serving, inspection, diagnostics and optional agent integrations.
 
-<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-
-- AI career recommendations (RIASEC)
-- Subject selection workflows
-- Student & school management
-- Analytics dashboards
-- API-first architecture
+- Cross-platform Go CLI
+- Static and browser-rendered mirroring
+- Local preview and inspection
+- Optional MCP/agent integration
+- MIT licensed
 
 </td>
 <td width="33%" valign="top">
 
-### FlowOps
-**Enterprise Operations Platform**
+### Turyen
+**Local-First Personal AI Assistant**
 
-A multi-tenant platform that manages everything *after* a business becomes a customer. The operational core of the Void ecosystem: workflows, staff, documents, maintenance, finance, communication and AI automation.
+A context-aware desktop assistant designed around private, evidence-grounded recall. It combines a Go orchestration backend with Python intelligence, Rust normalization and a persistent MySQL data layer.
 
-<img src="https://img.shields.io/badge/Next.js%2014-000?style=flat-square&logo=nextdotjs"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-
-- Organization & workspace management
-- Multi-role RBAC (Owner, PM, Staff, Tenant)
-- Property, tenant & lease management
-- Maintenance & inspections
-- Financial reporting & payments
-- Document intelligence
-- AI workflow automation
+- Retrieval and evidence-backed answers
+- Local context, projects and task memory
+- Claim review and verification boundaries
+- Privacy-aware capture and policy controls
+- Tauri desktop application foundation
 
 </td>
 <td width="33%" valign="top">
 
-### VOID Nexus
-**AI Business Acquisition Engine**
+### [EAK Orbitals](https://eakorbitals.com)
+**Earth Intelligence & AI Systems**
 
-Discovers businesses without websites, generates AI-powered website previews, scores leads, runs outreach and converts prospects into FlowOps customers.
+Professional software engineering work on a modular Earth-intelligence platform, spanning geospatial infrastructure, scientific data systems, model integration and customer-facing applications.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/AI-7c3aed?style=flat-square"/>
-
-- Business discovery
-- Lead scoring
-- AI website generation
-- Preview & revisions
-- Outreach automation
-- Client onboarding
+- Earth and geospatial intelligence platform
+- Data, model and inference integration
+- Satellite and Virtual Earth workflows
+- Authenticated customer applications
+- AI-assisted analysis and orchestration
 
 </td>
 </tr>
 </table>
-
-### How the ecosystem fits together
-
-<p align="center">
-  <img src="assets/ecosystem.svg" alt="Void Nexus feeds clients into FlowOps" width="100%"/>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
 
