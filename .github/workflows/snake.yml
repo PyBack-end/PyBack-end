@@ -22,6 +22,22 @@ jobs:
             dist/github-snake.svg?color_snake=%237c3aed&color_dots=%23ede9fe,%23d8b4fe,%23c084fc,%23a855f7,%236d28d9
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%23e9d5ff&color_dots=%23161b22,%233b1a7a,%235b21b6,%237c3aed,%23c084fc
 
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: show_icons=true&theme=midnight-purple&hide_border=true&border_radius=12
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: layout=compact&theme=midnight-purple&hide_border=true&border_radius=12
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
