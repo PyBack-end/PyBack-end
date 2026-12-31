@@ -31,7 +31,7 @@ jobs:
         run: python scripts/render_profile_gifs.py
       - name: Commit GIFs
         run: |
-          if git diff --quiet -- assets/*.gif; then
+          if [ -z "$(git status --porcelain -- assets/*.gif)" ]; then
             echo "GIFs are already up to date."
             exit 0
           fi
