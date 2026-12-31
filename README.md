@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software & AI at EAK Orbitals"/>
+  <img src="assets/header.gif" width="100%" alt="Njabulo Thango, Head of Software & AI at EAK Orbitals"/>
 </p>
 
 <p align="center">
@@ -9,15 +9,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Njabulo Thango Head of Software &amp; AI @ EAK Orbitals I&#x27;m a self-taught software engineer from South Africa. Backend work is my home ground: APIs, data and the systems that hold a product together. These days much of my attention goes to AI infrastructure: Ollama, Groq, RAG and multi-agent workflows. [1] Self-taught start: learned software engineering on my own. [2] Backend and systems: APIs, databases, distributed systems. [3] Joined EAK Orbitals, a South African space engineering team, as Backend Software Developer. [4] Today: Head of Software &amp; AI at EAK Orbitals."/>
+  <img src="assets/about.gif" width="100%" alt="Njabulo Thango Head of Software &amp; AI @ EAK Orbitals I&#x27;m a self-taught software engineer from South Africa. Backend work is my home ground: APIs, data and the systems that hold a product together. These days much of my attention goes to AI infrastructure: Ollama, Groq, RAG and multi-agent workflows. [1] Self-taught start: learned software engineering on my own. [2] Backend and systems: APIs, databases, distributed systems. [3] Joined EAK Orbitals, a South African space engineering team, as Backend Software Developer. [4] Today: Head of Software &amp; AI at EAK Orbitals."/>
 </p>
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Languages:  Python, Go, JavaScript, TypeScript, C, Rust, Dart Frameworks: FastAPI, Flask, Django, React, Next.js, Tailwind, Flutter Data:       MySQL, PostgreSQL, PostGIS, Redis, SQLite Tooling:    Docker, Nginx, Linux, Ubuntu, Cloudflare, Git, CI/CD AI:         Ollama, Groq, RAG, MCP, machine learning Collaboration on self-hosted LLMs, developer tools and education tech."/>
+  <img src="assets/stack.gif" width="100%" alt="Languages:  Python, Go, JavaScript, TypeScript, C, Rust, Dart Frameworks: FastAPI, Flask, Django, React, Next.js, Tailwind, Flutter Data:       MySQL, PostgreSQL, PostGIS, Redis, SQLite Tooling:    Docker, Nginx, Linux, Ubuntu, Cloudflare, Git, CI/CD AI:         Ollama, Groq, RAG, MCP, machine learning Collaboration on self-hosted LLMs, developer tools and education tech."/>
 </p>
 
 <p align="center">
-  <img src="assets/project.svg" width="100%" alt="ClonX: a command-line tool, written in Go, that saves a local copy of a website you own or have permission to copy. You give ClonX a URL. It fetches the start page, follows links to other pages on the same host and downloads the assets those pages use. With --render, it loads the site in headless Chrome first, so content built by JavaScript is captured too. The copy is written to the clones/ folder on your machine. Summarise it with clonx inspect or serve it with clonx serve. It copies what the browser can see. Server-side code, databases and logins are not recovered."/>
+  <img src="assets/project.gif" width="100%" alt="ClonX: a command-line tool, written in Go, that saves a local copy of a website you own or have permission to copy. You give ClonX a URL. It fetches the start page, follows links to other pages on the same host and downloads the assets those pages use. With --render, it loads the site in headless Chrome first, so content built by JavaScript is captured too. The copy is written to the clones/ folder on your machine. Summarise it with clonx inspect or serve it with clonx serve. It copies what the browser can see. Server-side code, databases and logins are not recovered."/>
 </p>
 
 ```sh
