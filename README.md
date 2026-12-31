@@ -36,12 +36,9 @@ My current work focuses on software engineering and AI infrastructure, including
 
 ### [ClonX](https://github.com/PyBack-end/clonx)
 
-A command-line tool written in Go that saves a local copy of a website you own or have permission to copy. It crawls pages on the same host and downloads the assets they use. With `--render`, it uses headless Chrome to capture JavaScript-rendered content.
-
 <p align="center">
   <img src="assets/project.svg" width="100%" alt="ClonX terminal project illustration"/>
 </p>
-
 ## GitHub
 
 <p align="center">
