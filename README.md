@@ -12,6 +12,19 @@
   <img src="assets/about.svg" width="100%" alt="Head of Software & AI at EAK Orbitals. Self-taught backend engineer from South Africa. Python, Go, TypeScript. Focused on AI infrastructure, distributed systems and databases."/>
 </p>
 
+## About Me
+
+I'm Njabulo, a self-taught software engineer from South Africa. Backend work is my home ground: APIs, data and the systems that hold a product together. I work mainly in Python, Go and TypeScript, with Docker, Redis and Linux underneath.
+
+These days much of my attention goes to AI infrastructure, including running models with Ollama and Groq, retrieval-augmented generation and multi-agent workflows.
+
+## My Journey
+
+- **Self-taught start.** I learned software engineering on my own.
+- **Backend and systems.** I specialised in APIs, databases and distributed systems.
+- **Into space tech.** I joined EAK Orbitals, a South African space engineering team, as Backend Software Developer.
+- **Today.** I'm Head of Software & AI at EAK Orbitals.
+
 ## Project
 
 ### [ClonX](https://github.com/PyBack-end/clonx)
