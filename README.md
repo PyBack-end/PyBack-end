@@ -8,6 +8,10 @@
   <a href="https://github.com/PyBack-end/clonx">ClonX</a>
 </p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Static terminal profile and neural network illustration"/>
+</p>
+
 ## About
 
 I'm a self-taught software engineer from South Africa. Backend engineering is my foundation: APIs, data, infrastructure and the systems that bring products together.
