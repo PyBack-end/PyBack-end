@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
+  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 ## About
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="About terminal showing profile, role, focus and technical stack"/>
+  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/about.svg" width="100%" alt="About terminal showing profile, role, focus and technical stack"/>
 </p>
 
 ## Featured Project
@@ -20,7 +20,7 @@
 
 
 <p align="center">
-  <img src="assets/project.svg" width="100%" alt="ClonX terminal with official logo and CLI commands"/>
+  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/project.svg" width="100%" alt="ClonX terminal with official logo and CLI commands"/>
 </p>
 
 ## GitHub
