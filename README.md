@@ -20,7 +20,7 @@
   <tr>
     <td width="150" align="center" valign="middle">
       <a href="https://github.com/PyBack-end/clonx">
-        <img src="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/clonx-globe-dark.gif" width="112" alt="Animated ClonX globe logo"/>
+        <img src="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/logo-globe-dark.svg" width="112" alt="ClonX globe and wordmark SVG"/>
       </a>
     </td>
     <td valign="middle">
