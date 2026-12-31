@@ -16,26 +16,11 @@
 
 ## Featured Project
 
-<table width="100%" bgcolor="#0d1117">
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <a href="https://github.com/PyBack-end/clonx">
-        <img src="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/logo-globe-dark.svg" width="112" alt="ClonX globe and wordmark SVG"/>
-      </a>
-    </td>
-    <td valign="middle">
-      <strong>ClonX</strong><br/>
-      <sub>Go-based website mirroring with optional AI-agent integration.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/PyBack-end/clonx">
-        <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/project.svg" width="100%" alt="ClonX terminal explaining its mirroring workflow and optional AI integration"/>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/PyBack-end/clonx">
+    <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/project.svg" width="100%" alt="ClonX terminal with its logo, mirroring workflow and optional AI integration"/>
+  </a>
+</p>
 
 ## GitHub
 
