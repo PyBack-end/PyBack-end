@@ -1,31 +1,31 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0d0620,50:3b1a7a,100:7c3aed&text=Njabulo%20Thango&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Systems%20%E2%80%A2%20AI%20Infrastructure&descSize=18&descAlignY=58&animation=twinkling" alt="Njabulo Thango header"/>
+  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software & AI"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=760&height=50&lines=Designing+APIs%2C+data+systems+and+scalable+software;Python+%7C+Go+%7C+JavaScript+%7C+TypeScript+%7C+C;Distributed+Systems+%26+Event-Driven+Architecture;Building+production-ready+SaaS+ecosystems" alt="Typing animation"/>
+  <a href="https://www.linkedin.com/in/njabulo-thango/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:njabulot.dev@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/PyBack-end/clonx">ClonX</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-South%20Africa-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white" alt="South Africa"/>
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Infra-a855f7?style=for-the-badge&logo=databricks&logoColor=white" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-c084fc?style=for-the-badge&logo=github&logoColor=white" alt="Open to collaboration"/>
+  <img src="assets/about.svg" width="100%" alt="Head of Software & AI from South Africa, focused on AI infrastructure and distributed systems"/>
 </p>
+
+## Project
 
 <p align="center">
-  <a href="https://github.com/PyBack-end?tab=followers"><img src="https://img.shields.io/github/followers/PyBack-end?label=Followers&style=flat-square&color=7c3aed&logo=github" alt="Followers"/></a>
+  <a href="https://github.com/PyBack-end/clonx">
+    <img src="assets/clonx.svg" width="100%" alt="How ClonX works: fetch, crawl, save, serve"/>
+  </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
+**[ClonX](https://github.com/PyBack-end/clonx)** is a Go CLI that mirrors websites you own or have permission to copy, so you can inspect and serve them locally. It does not recover server-side code or databases.
 
-## About
-
-Backend-focused software developer building **systems, APIs, and AI-powered products**. Self-taught, from South Africa, working primarily with Python, Go, TypeScript, SQL and modern AI tooling.
-
-I'm building an ecosystem that spans **education, business automation and operations**, while going deep on distributed systems, databases, Linux, cloud infrastructure and AI.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
+```sh
+go install github.com/PyBack-end/clonx/cmd/clonx@latest
+clonx mirror https://example.com --serve 127.0.0.1:8080
+```
 
 ## Tech Stack
 
@@ -57,43 +57,7 @@ I'm building an ecosystem that spans **education, business automation and operat
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
-
-## Featured Projects
-
-### [ClonX](https://github.com/PyBack-end/clonx)
-**Website Mirroring & Developer Tooling**
-
-A Go-based CLI for mirroring websites you own or have explicit permission to copy. Supports static and browser-rendered captures, local serving, inspection, diagnostics and optional agent integrations.
-
-- Cross-platform Go CLI
-- Static and rendered website mirroring
-- Local preview and inspection
-- Optional agent integrations
-- MIT licensed
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
-
-## Current Focus
-
-<table>
-<tr>
-<td><b>Backend engineering</b> & system architecture</td>
-<td><b>Distributed systems</b> with Go & Python</td>
-</tr>
-<tr>
-<td><b>AI infrastructure</b>: Ollama, Groq, RAG</td>
-<td><b>Multi-agent workflows</b> & automation</td>
-</tr>
-<tr>
-<td><b>Database engineering</b> & query optimization</td>
-<td><b>Linux servers</b>, networking & cloud</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
-
-## GitHub Analytics
+## GitHub
 
 <p align="center">
   <img width="49%" src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/output/stats.svg" alt="GitHub stats"/>
@@ -101,7 +65,7 @@ A Go-based CLI for mirroring websites you own or have explicit permission to cop
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=PyBack-end&theme=midnight-purple&hide_border=true&border_radius=12" alt="Streak stats"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=PyBack-end&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=8b949e&hide_border=true" alt="Streak stats"/>
 </p>
 
 ### Contribution Snake
@@ -114,35 +78,4 @@ A Go-based CLI for mirroring websites you own or have explicit permission to cop
     <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/output/github-snake-dark.svg"/>
   </picture>
   </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
-
-## Open Source Interests
-
-I'm keen to collaborate on projects involving:
-
-| | |
-|---|---|
-| AI infrastructure & self-hosted LLMs | Backend engineering with Python & Go |
-| Distributed systems & event-driven architecture | Developer tools & productivity platforms |
-| Education technology | Cloud-native infrastructure |
-| Open-source AI & automation systems | |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=3" width="100%" alt=""/>
-
-## Connect
-
-<p align="center">
-  <a href="mailto:njabulot.dev@gmail.com"><img src="https://img.shields.io/badge/Email-njabulot.dev%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/njabulo-thango"><img src="https://img.shields.io/badge/LinkedIn-Njabulo%20Thango-a855f7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/PyBack-end"><img src="https://img.shields.io/badge/GitHub-PyBack--end-c084fc?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1500&color=A855F7&center=true&vCenter=true&width=500&lines=Building+systems%2C+not+just+projects." alt="Tagline"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:7c3aed,100:0d0620&animation=twinkling" alt="Footer"/>
 </p>
