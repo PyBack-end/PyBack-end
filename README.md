@@ -11,7 +11,7 @@
 ## About
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/about-v3.svg" width="100%" alt="Expanded profile terminal showing experience, projects, skills and certifications"/>
+  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/about-v4.svg" width="100%" alt="Expanded profile terminal showing experience, projects, skills and certifications"/>
 </p>
 
 ## Featured Project
