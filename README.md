@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software & AI"/>
+  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software & AI at EAK Orbitals"/>
 </p>
 
 <p align="center">
@@ -9,18 +9,22 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Head of Software & AI from South Africa, focused on AI infrastructure and distributed systems"/>
+  <img src="assets/about.svg" width="100%" alt="Head of Software & AI at EAK Orbitals. Self-taught backend engineer from South Africa. Python, Go, TypeScript. Focused on AI infrastructure, distributed systems and databases."/>
 </p>
 
 ## Project
 
-<p align="center">
-  <a href="https://github.com/PyBack-end/clonx">
-    <img src="assets/clonx.svg" width="100%" alt="How ClonX works: fetch, crawl, save, serve"/>
-  </a>
-</p>
+### [ClonX](https://github.com/PyBack-end/clonx)
 
-**[ClonX](https://github.com/PyBack-end/clonx)** is a Go CLI that mirrors websites you own or have permission to copy, so you can inspect and serve them locally. It does not recover server-side code or databases.
+A command-line tool, written in Go, that saves a local copy of a website you own or have permission to copy.
+
+**How it works**
+
+You give ClonX a URL. It fetches the start page, follows links to other pages on the same host and downloads the assets those pages use. With `--render`, it loads the site in headless Chrome first, so content built by JavaScript is captured too.
+
+The copy is written to the `clones/` folder on your machine. You can summarise it with `clonx inspect` or serve it locally with `clonx serve`.
+
+It copies what the browser can see. Server-side code, databases and logins are not recovered.
 
 ```sh
 go install github.com/PyBack-end/clonx/cmd/clonx@latest
