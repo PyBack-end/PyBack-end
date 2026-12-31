@@ -9,70 +9,21 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Head of Software & AI at EAK Orbitals. Self-taught backend engineer from South Africa. Python, Go, TypeScript. Focused on AI infrastructure, distributed systems and databases."/>
+  <img src="assets/about.svg" width="100%" alt="Njabulo Thango Head of Software &amp; AI @ EAK Orbitals I&#x27;m a self-taught software engineer from South Africa. Backend work is my home ground: APIs, data and the systems that hold a product together. These days much of my attention goes to AI infrastructure: Ollama, Groq, RAG and multi-agent workflows. [1] Self-taught start: learned software engineering on my own. [2] Backend and systems: APIs, databases, distributed systems. [3] Joined EAK Orbitals, a South African space engineering team, as Backend Software Developer. [4] Today: Head of Software &amp; AI at EAK Orbitals."/>
 </p>
 
-## About Me
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Languages:  Python, Go, JavaScript, TypeScript, C, Rust, Dart Frameworks: FastAPI, Flask, Django, React, Next.js, Tailwind, Flutter Data:       MySQL, PostgreSQL, PostGIS, Redis, SQLite Tooling:    Docker, Nginx, Linux, Ubuntu, Cloudflare, Git, CI/CD AI:         Ollama, Groq, RAG, MCP, machine learning Collaboration on self-hosted LLMs, developer tools and education tech."/>
+</p>
 
-I'm Njabulo, a self-taught software engineer from South Africa. Backend work is my home ground: APIs, data and the systems that hold a product together. I work mainly in Python, Go and TypeScript, with Docker, Redis and Linux underneath.
-
-These days much of my attention goes to AI infrastructure, including running models with Ollama and Groq, retrieval-augmented generation and multi-agent workflows.
-
-## My Journey
-
-- **Self-taught start.** I learned software engineering on my own.
-- **Backend and systems.** I specialised in APIs, databases and distributed systems.
-- **Into space tech.** I joined EAK Orbitals, a South African space engineering team, as Backend Software Developer.
-- **Today.** I'm Head of Software & AI at EAK Orbitals.
-
-## Project
-
-### [ClonX](https://github.com/PyBack-end/clonx)
-
-A command-line tool, written in Go, that saves a local copy of a website you own or have permission to copy.
-
-**How it works**
-
-You give ClonX a URL. It fetches the start page, follows links to other pages on the same host and downloads the assets those pages use. With `--render`, it loads the site in headless Chrome first, so content built by JavaScript is captured too.
-
-The copy is written to the `clones/` folder on your machine. You can summarise it with `clonx inspect` or serve it locally with `clonx serve`.
-
-It copies what the browser can see. Server-side code, databases and logins are not recovered.
+<p align="center">
+  <img src="assets/project.svg" width="100%" alt="ClonX: a command-line tool, written in Go, that saves a local copy of a website you own or have permission to copy. You give ClonX a URL. It fetches the start page, follows links to other pages on the same host and downloads the assets those pages use. With --render, it loads the site in headless Chrome first, so content built by JavaScript is captured too. The copy is written to the clones/ folder on your machine. Summarise it with clonx inspect or serve it with clonx serve. It copies what the browser can see. Server-side code, databases and logins are not recovered."/>
+</p>
 
 ```sh
 go install github.com/PyBack-end/clonx/cmd/clonx@latest
 clonx mirror https://example.com --serve 127.0.0.1:8080
 ```
-
-## Tech Stack
-
-<p align="center">
-  <b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=python,go,js,ts,c,rust,dart&theme=dark" alt="Python, Go, JavaScript, TypeScript, C, Rust and Dart"/>
-</p>
-
-<p align="center">
-  <b>Frameworks & Frontend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,nextjs,tailwind,flutter&theme=dark" alt="FastAPI, Flask, Django, React, Next.js, Tailwind CSS and Flutter"/>
-</p>
-
-<p align="center">
-  <b>Data & Databases</b><br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite&theme=dark" alt="MySQL, PostgreSQL, Redis and SQLite"/>
-</p>
-
-<p align="center">
-  <b>Infrastructure & Tooling</b><br><br>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,cloudflare,git,github,vscode&theme=dark" alt="Docker, Nginx, Linux, Ubuntu, Cloudflare, Git, GitHub and VS Code"/>
-</p>
-
-<p align="center">
-  <b>Other Technologies</b><br><br>
-  <img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS"/>
-  <img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge" alt="Model Context Protocol"/>
-  <img src="https://img.shields.io/badge/AI%2FML-6E40C9?style=for-the-badge" alt="AI and machine learning"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
-</p>
 
 ## GitHub
 
