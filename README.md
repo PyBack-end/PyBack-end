@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
+  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 ## About
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/about-v5.svg" width="100%" alt="Expanded profile terminal showing experience, projects, skills and certifications"/>
+  <img src="assets/about-v5.svg" width="100%" alt="Expanded profile terminal showing experience, projects, skills and certifications"/>
 </p>
 
 ## Featured Project
