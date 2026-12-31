@@ -3,7 +3,7 @@
 text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace}
 .dot{opacity:.8}
 .line{opacity:0;animation:show .45s ease-out forwards}
-.line:nth-of-type(1){animation-delay:.25s}.line:nth-of-type(2){animation-delay:.65s}.line:nth-of-type(3){animation-delay:1.05s}.line:nth-of-type(4){animation-delay:1.45s}.line:nth-of-type(5){animation-delay:1.85s}
+.line-1{animation-delay:.25s}.line-2{animation-delay:.65s}.line-3{animation-delay:1.05s}.line-4{animation-delay:1.45s}.line-5{animation-delay:1.85s}
 .cursor{animation:blink 1s steps(1) infinite}
 @keyframes show{to{opacity:1}}
 @keyframes blink{50%{opacity:0}}
@@ -16,10 +16,10 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,mon
 <text x="600" y="37" fill="#8b949e" font-size="17" text-anchor="middle">clonx · terminal</text>
 <text x="42" y="105" fill="#a78bfa" font-size="22">$ go install github.com/PyBack-end/clonx/cmd/clonx@latest</text>
 <text x="42" y="153" fill="#8b949e" font-size="19"># Install ClonX</text>
-<g class="line"><text x="42" y="211" fill="#a78bfa" font-size="22">$ clonx mirror https://example.com --serve 127.0.0.1:8080</text></g>
-<g class="line"><text x="42" y="259" fill="#8b949e" font-size="19"># Crawl pages on the same host and download their assets</text></g>
-<g class="line"><text x="42" y="307" fill="#f5f3ff" font-size="21">[clonx] mirror complete</text></g>
-<g class="line"><text x="42" y="355" fill="#8b949e" font-size="19">Serving local copy at <tspan fill="#a78bfa">http://127.0.0.1:8080</tspan></text></g>
+<g class="line line-1"><text x="42" y="211" fill="#a78bfa" font-size="22">$ clonx mirror https://example.com --serve 127.0.0.1:8080</text></g>
+<g class="line line-2"><text x="42" y="259" fill="#8b949e" font-size="19"># Crawl pages on the same host and download their assets</text></g>
+<g class="line line-3"><text x="42" y="307" fill="#f5f3ff" font-size="21">[clonx] mirror complete</text></g>
+<g class="line line-4"><text x="42" y="355" fill="#8b949e" font-size="19">Serving local copy at <tspan fill="#a78bfa">http://127.0.0.1:8080</tspan></text></g>
 <rect class="cursor" x="42" y="383" width="11" height="23" rx="1" fill="#a78bfa"/>
 <circle class="pulse" cx="1152" cy="390" r="4" fill="#a78bfa"/>
 </svg>
