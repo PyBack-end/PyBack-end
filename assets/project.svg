@@ -1,22 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="ClonX terminal with official globe and wordmark SVG, website mirroring workflow, and optional AI integration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="ClonX terminal with website mirroring workflow, and optional AI integration">
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .muted{fill:#8b949e}.white{fill:#f5f3ff}.purple{fill:#c4b5fd}.green{fill:#86efac}.blue{fill:#93c5fd}.small{font-size:15px}.body{font-size:18px}.heading{font-size:20px;font-weight:700}
 </style>
 <rect x="1" y="1" width="1198" height="758" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <circle cx="34" cy="32" r="7" fill="#ff5f56"/><circle cx="58" cy="32" r="7" fill="#ffbd2e"/><circle cx="82" cy="32" r="7" fill="#27c93f"/>
-<g transform="translate(895 64) scale(.45)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="70" cy="70" r="62" fill="#2563eb" stroke="none"/>
-  <g stroke="#fff" stroke-width="6">
-    <circle cx="70" cy="70" r="46"/>
-    <ellipse cx="70" cy="70" rx="20" ry="46"/>
-    <path d="M24 70h92M32 46h76M32 94h76"/>
-  </g>
-  <g transform="translate(172 -14)" stroke-width="17">
-    <path stroke="#f8fafc" d="M67 77.4a32 32 0 1 0 0 45.2M100 40v92M188 100a32 32 0 1 1-64 0a32 32 0 0 1 64 0M222 132V68M222 96a28 28 0 0 1 56 0v36"/>
-    <path stroke="#2563eb" d="M312 72l52 58M364 72l-52 58"/>
-  </g>
-</g>
 <text x="55" y="93" font-size="28" font-weight="700" class="purple">ClonX</text>
 <text x="55" y="124" class="body muted">A Go-based website mirroring tool for sites you own or are authorised to copy.</text>
 <path d="M55 151H1145" stroke="#30363d"/>
