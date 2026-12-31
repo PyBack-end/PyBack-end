@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="ClonX terminal showing the official ClonX globe logo and CLI commands"><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes appear{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{50%{opacity:0}}
+.line{opacity:0;animation:appear .3s ease-out forwards}
+</style>
+<rect x="1" y="1" width="1198" height="498" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<circle cx="34" cy="32" r="7" fill="#ff5f56"/><circle cx="58" cy="32" r="7" fill="#ffbd2e"/><circle cx="82" cy="32" r="7" fill="#27c93f"/>
+<text x="600" y="39" font-size="13" text-anchor="middle" fill="#8b949e">clonx / terminal</text>
+<g transform="translate(55 85) scale(.62)">
+  <circle cx="70" cy="70" r="62" fill="#2563eb"/>
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"><circle cx="70" cy="70" r="46"/><ellipse cx="70" cy="70" rx="20" ry="46"/><path d="M24 70h92M32 46h76M32 94h76"/></g>
+  <g transform="translate(172 -14)" fill="none" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#f8fafc" d="M67 77.4a32 32 0 1 0 0 45.2M100 40v92M188 100a32 32 0 1 1-64 0a32 32 0 0 1 64 0M222 132V68M222 96a28 28 0 0 1 56 0v36"/>
+    <path stroke="#2563eb" d="M312 72l52 58M364 72l-52 58"/>
+  </g>
+</g>
+<text x="55" y="255" font-size="17" fill="#8b949e">Go-based website mirroring CLI</text>
+<path d="M55 280H1145" stroke="#30363d"/>
+<text class="line" x="55" y="330" font-size="19" fill="#a78bfa">$ go install github.com/PyBack-end/clonx/cmd/clonx@latest</text>
+<text class="line" x="55" y="375" font-size="19" fill="#f5f3ff" style="animation-delay:.5s">$ clonx mirror https://example.com --render</text>
+<text class="line" x="55" y="420" font-size="19" fill="#f5f3ff" style="animation-delay:1s">$ clonx inspect clones/example.com</text>
+<text class="line" x="55" y="465" font-size="19" fill="#a78bfa" style="animation-delay:1.5s">$ clonx serve --addr 127.0.0.1:8080 clones/example.com</text>
+<rect x="1" y="1" width="1198" height="498" rx="18" fill="none" stroke="#a78bfa" stroke-width="1.5" opacity=".65"/>
+</svg>
