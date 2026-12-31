@@ -18,12 +18,6 @@
 
 <p align="center">
   <a href="https://github.com/PyBack-end/clonx">
-    <img src="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/clonx-globe-dark.gif" width="190" alt="Animated ClonX globe logo"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/PyBack-end/clonx">
     <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/project.svg" width="100%" alt="ClonX terminal explaining its mirroring workflow and optional AI integration"/>
   </a>
 </p>
