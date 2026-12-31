@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.gif" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
+  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
 </p>
 
 <p align="center">
@@ -8,35 +8,19 @@
   <a href="https://github.com/PyBack-end/clonx">ClonX</a>
 </p>
 
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="Static terminal profile and neural network illustration"/>
-</p>
-
 ## About
 
-I'm a self-taught software engineer from South Africa. Backend engineering is my foundation: APIs, data, infrastructure and the systems that bring products together.
-
-My current work focuses on software engineering and AI infrastructure, including local models, LLM applications, retrieval-augmented generation and agent workflows.
-
-- **Role:** Head of Software & AI at EAK Orbitals
-- **Focus:** Backend systems, AI infrastructure, developer tooling and distributed systems
-- **Based in:** South Africa
-
-## Technical Stack
-
-| Area | Technologies |
-|---|---|
-| Languages | Python, Go, JavaScript, TypeScript, C, Rust, Dart |
-| Frameworks | FastAPI, Flask, Django, React, Next.js, Tailwind, Flutter |
-| Data | MySQL, PostgreSQL, PostGIS, Redis, SQLite |
-| Infrastructure | Docker, Nginx, Linux, Ubuntu, Cloudflare, Git, CI/CD |
-| AI | Ollama, Groq, RAG, MCP, machine learning |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/about-v5.svg" width="100%" alt="Expanded profile terminal showing experience, projects, skills and certifications"/>
+</p>
 
 ## Featured Project
 
-### [ClonX](https://github.com/PyBack-end/clonx)
-
-A command-line tool written in Go that saves a local copy of a website you own or have permission to copy. It crawls pages on the same host and downloads the assets they use. With `--render`, it uses headless Chrome to capture JavaScript-rendered content.
+<p align="center">
+  <a href="https://github.com/PyBack-end/clonx">
+    <img src="https://raw.githubusercontent.com/PyBack-end/PyBack-end/refactor/profile-terminal-refresh/assets/project.svg" width="100%" alt="ClonX terminal overview. Open the image to view the project repository."/>
+  </a>
+</p>
 
 ## GitHub
 

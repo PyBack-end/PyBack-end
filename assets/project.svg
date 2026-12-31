@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="ClonX terminal with website mirroring workflow, and optional AI integration">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{fill:#8b949e}.white{fill:#f5f3ff}.purple{fill:#c4b5fd}.green{fill:#86efac}.blue{fill:#93c5fd}.small{font-size:15px}.body{font-size:18px}.heading{font-size:20px;font-weight:700}
+</style>
+<rect x="1" y="1" width="1198" height="758" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<circle cx="34" cy="32" r="7" fill="#ff5f56"/><circle cx="58" cy="32" r="7" fill="#ffbd2e"/><circle cx="82" cy="32" r="7" fill="#27c93f"/>
+<text x="55" y="93" font-size="28" font-weight="700" class="purple">ClonX</text>
+<text x="55" y="124" class="body muted">A Go-based website mirroring tool for sites you own or are authorised to copy.</text>
+<path d="M55 151H1145" stroke="#30363d"/>
+<text x="55" y="190" class="heading purple">01 / HOW THE MIRROR IS CREATED</text>
+<text x="55" y="232" class="body green">$ clonx mirror https://your-site.example</text>
+<text x="55" y="270" class="body white">[1] Fetches the starting page and discovers links within the crawl scope.</text>
+<text x="55" y="306" class="body white">[2] Collects accessible pages, stylesheets, scripts, images and other assets.</text>
+<text x="55" y="342" class="body white">[3] Optional browser rendering captures pages built with client-side JavaScript.</text>
+<text x="55" y="378" class="body white">[4] Writes the mirrored files into a local directory for inspection or serving.</text>
+<text x="55" y="414" class="body green">✓ Local mirror created: ./clones/your-site.example</text>
+<path d="M55 443H1145" stroke="#30363d"/>
+<text x="55" y="482" class="heading purple">02 / OPTIONAL AI WORKFLOW</text>
+<text x="55" y="520" class="body green">$ ask your AI assistant to inspect an authorised website</text>
+<text x="55" y="557" class="body blue">AI assistant  →  ClonX MCP tool  →  local website mirror</text>
+<text x="55" y="593" class="body white">The assistant can request a mirror, then inspect its pages and assets to</text>
+<text x="55" y="623" class="body white">summarise content, explain page structure or help analyse the site.</text>
+<text x="55" y="653" class="body muted">MCP connects the assistant to ClonX; AI is optional. ClonX also runs standalone.</text>
+<text x="55" y="696" class="small muted">A mirror represents accessible front-end content. It does not recreate private APIs, databases,</text>
+<text x="55" y="719" class="small muted">authentication or the original hosting environment. No bypassing access controls.</text>
+<text x="55" y="746" class="small purple">↗ OPEN PROJECT: github.com/Py-Back-end/clonx</text>
+</svg>
