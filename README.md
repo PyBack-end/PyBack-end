@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.gif" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
+  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software and AI"/>
 </p>
 
 <p align="center">
@@ -38,10 +38,9 @@ My current work focuses on software engineering and AI infrastructure, including
 
 A command-line tool written in Go that saves a local copy of a website you own or have permission to copy. It crawls pages on the same host and downloads the assets they use. With `--render`, it uses headless Chrome to capture JavaScript-rendered content.
 
-```sh
-go install github.com/PyBack-end/clonx/cmd/clonx@latest
-clonx mirror https://example.com --serve 127.0.0.1:8080
-```
+<p align="center">
+  <img src="assets/project.svg" width="100%" alt="ClonX terminal project illustration"/>
+</p>
 
 ## GitHub
 
