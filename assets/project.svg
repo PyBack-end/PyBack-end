@@ -24,4 +24,5 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <text x="55" y="653" class="body muted">MCP connects the assistant to ClonX; AI is optional. ClonX also runs standalone.</text>
 <text x="55" y="696" class="small muted">A mirror represents accessible front-end content. It does not recreate private APIs, databases,</text>
 <text x="55" y="719" class="small muted">authentication or the original hosting environment. No bypassing access controls.</text>
+<text x="55" y="746" class="small purple">↗ OPEN PROJECT: github.com/Py-Back-end/clonx</text>
 </svg>
