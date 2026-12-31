@@ -20,10 +20,7 @@
   <tr>
     <td width="112" align="center" valign="middle">
       <a href="https://github.com/PyBack-end/clonx">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/clonx-globe-dark.gif"/>
-          <img src="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/clonx-globe.gif" width="96" alt="ClonX animated dotted globe"/>
-        </picture>
+        <img src="https://raw.githubusercontent.com/PyBack-end/clonx/main/docs/logo/clonx-globe-dark.gif" width="96" alt="ClonX animated dotted globe"/>
       </a>
     </td>
     <td valign="middle">
