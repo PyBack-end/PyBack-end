@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Render the animated profile SVGs to GIFs that GitHub README reliably plays."""
+"""Render animated profile SVGs to README-compatible GIFs.
+
+The header loops continuously. The text-heavy sections play once and hold
+their final frame so readers have time to read the content.
+"""
 from pathlib import Path
 from io import BytesIO
 import base64
@@ -17,7 +21,7 @@ FRAME_DELAY_MS = 250
 
 
 def dimensions(svg: str) -> tuple[int, int]:
-    match = re.search(r'<svg[^>]*viewBox=["\']\s*[-\d.]+\s+[-\d.]+\s+([\d.]+)\s+([\d.]+)', svg)
+    match = re.search(r'<svg[^>]*viewBox=["\\']\\s*[-\\d.]+\\s+[-\\d.]+\\s+([\\d.]+)\\s+([\\d.]+)', svg)
     if not match:
         raise ValueError("Could not read SVG viewBox dimensions")
     w, h = float(match.group(1)), float(match.group(2))
@@ -42,15 +46,19 @@ def render(name: str, browser) -> None:
         page.wait_for_timeout(FRAME_DELAY_MS)
         png = page.locator("#art").screenshot(animations="allow")
         frames.append(Image.open(BytesIO(png)).convert("RGB").convert("P", palette=Image.Palette.ADAPTIVE, colors=192))
-    frames[0].save(
-        target,
-        save_all=True,
-        append_images=frames[1:],
-        duration=FRAME_DELAY_MS,
-        loop=0,
-        optimize=True,
-        disposal=2,
-    )
+
+    save_options = {
+        "save_all": True,
+        "append_images": frames[1:],
+        "duration": FRAME_DELAY_MS,
+        "optimize": True,
+        "disposal": 2,
+    }
+    if name == "header":
+        # A zero loop count means infinite playback.
+        save_options["loop"] = 0
+    # No loop extension for the other GIFs: they play once and hold the last frame.
+    frames[0].save(target, **save_options)
     page.close()
     print(f"Rendered {target.relative_to(ROOT)} ({target.stat().st_size:,} bytes)")
 
