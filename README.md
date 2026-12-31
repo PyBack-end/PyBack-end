@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.gif" width="100%" alt="Njabulo Thango, Head of Software & AI at EAK Orbitals"/>
+  <img src="assets/header.svg" width="100%" alt="Njabulo Thango, Head of Software & AI at EAK Orbitals"/>
 </p>
 
 <p align="center">
