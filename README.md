@@ -20,11 +20,6 @@
   <img src="assets/project.svg" width="100%" alt="ClonX: a command-line tool, written in Go, that saves a local copy of a website you own or have permission to copy. You give ClonX a URL. It fetches the start page, follows links to other pages on the same host and downloads the assets those pages use. With --render, it loads the site in headless Chrome first, so content built by JavaScript is captured too. The copy is written to the clones/ folder on your machine. Summarise it with clonx inspect or serve it with clonx serve. It copies what the browser can see. Server-side code, databases and logins are not recovered."/>
 </p>
 
-```sh
-go install github.com/PyBack-end/clonx/cmd/clonx@latest
-clonx mirror https://example.com --serve 127.0.0.1:8080
-```
-
 ## GitHub
 
 <p align="center">
